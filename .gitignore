@@ -3,3 +3,5 @@ main.c
 binary_tree_print.c
 0-node
 7-in
+8-post
+8-main.c

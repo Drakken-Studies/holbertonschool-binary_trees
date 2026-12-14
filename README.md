@@ -23,3 +23,5 @@ properties and time complexity.
 - 6-binary_tree_preorder.c, a function that traverses a binary tree using pre-order traversal.
 
 - 7-binary_tree_inorder.c, a function that traverses a binary tree using in-order traversal.
+
+- 8-binart_tree_postorder.c, a function that traverses a binary tree using post-order traversal
