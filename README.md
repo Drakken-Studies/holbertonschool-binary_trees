@@ -15,3 +15,5 @@ properties and time complexity.
 - 2-binary_tree_insert_right.c, function that inserts a node as the right child of another node.
 
 - 3-binary_tree_delete.c, a function that deletes an entire binary tree.
+
+- 4-binary_tree_is_leaf.c, a function that checks if a node is a leaf.
