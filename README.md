@@ -19,3 +19,5 @@ properties and time complexity.
 - 4-binary_tree_is_leaf.c, a function that checks if a node is a leaf.
 
 - 5-binary_tree_is_root.c, a function that checks if a node is a root.
+
+- 6-binary_tree_preorder.c, a function that traverses a binary tree using pre-order traversal.
