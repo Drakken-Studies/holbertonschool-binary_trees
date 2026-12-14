@@ -35,3 +35,5 @@ properties and time complexity.
 - 12-binary_tree_leaves.c, a function that counts the leaves in a binary tree.
 
 - 13-binary_tree_nodes.c, a function that counts nodes with at least one child in a binary tree.
+
+- 14-binary_tree_balance.c, a function that measures the balance factor of a binary tree.
