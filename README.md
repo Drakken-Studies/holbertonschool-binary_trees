@@ -1,1 +1,11 @@
 # holbertonschool-binary_trees
+
+This project focuses on binary trees in C, including the creation,
+insertion, deletion and traversal of nodes. It also explores the
+differences between binary trees and binary search trees, tree
+properties and time complexity.
+
+
+## Tasks
+
+- 0-binary_tree_node.c, a function that creates a binary tree node.
