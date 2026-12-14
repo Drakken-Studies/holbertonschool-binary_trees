@@ -9,3 +9,5 @@ properties and time complexity.
 ## Tasks
 
 - 0-binary_tree_node.c, a function that creates a binary tree node.
+
+- 1-binary_tree_insert_left.c, a function that inserts a node as the left child of another node.
