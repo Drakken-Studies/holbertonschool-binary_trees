@@ -29,3 +29,5 @@ properties and time complexity.
 - 9-binary_tree_height.c, a function that measures the height of a binary tree.
 
 - 10-binary_tree_depth.c, a function that measures the depth of a node in a binary tree.
+
+- 11-binary_tree_size.c, a function that measures the size of a binary tree.
