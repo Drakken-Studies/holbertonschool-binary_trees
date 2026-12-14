@@ -33,3 +33,5 @@ properties and time complexity.
 - 11-binary_tree_size.c, a function that measures the size of a binary tree.
 
 - 12-binary_tree_leaves.c, a function that counts the leaves in a binary tree.
+
+- 13-binary_tree_nodes.c, a function that counts nodes with at least one child in a binary tree.
