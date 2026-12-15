@@ -41,3 +41,5 @@ properties and time complexity.
 - 15-binary_tree_is_full.c, a function that checks if a binary tree is full.
 
 - 16-binary_tree_is_perfect.c, a function that checks if a binary tree is perfect.
+
+- 17-binary_tree_sibling.c, a function that finds the sibling of a node.
